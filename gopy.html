@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Góp ý - 12A1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header-banner"><h1 class="header-title">Tập thể lớp 12A1</h1></header>
+        <nav class="navbar">
+            <ul>
+				<li><a href="index.html">Trang chủ</a></li>
+                <li><a href="thanhvien.html">Các thành viên lớp</a></li>
+                <li><a href="giaovien.html">Các giáo viên giảng dạy</a></li>
+                <li><a href="thanhtich.html">Những thành tích đã cùng nhau đạt được</a></li>
+                <li><a href="kyniem.html">Những kỷ niệm đáng quý cùng nhau</a></li>
+                <li><a href="gopy.html" class="active">Góp ý</a></li>
+            </ul>
+        </nav>
+
+        <main class="main-content">
+            <h2 class="page-title">Hòm thư góp ý</h2>
+
+            <div class="form-container" id="form-section">
+                <form id="formGopY">
+                    <div class="form-group">
+                        <label for="hovaten">Họ và tên (*)</label>
+                        <input type="text" id="hovaten" name="hovaten" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email (*)</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="camnhan">Cảm nhận về trang web (*)</label>
+                        <select id="camnhan" name="camnhan" required>
+                            <option value="">-- Chọn đánh giá --</option>
+                            <option value="Tốt">Giao diện đẹp, dễ sử dụng</option>
+                            <option value="Cần cải thiện">Cần thêm chức năng</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="noidung">Nội dung góp ý (*)</label>
+                        <textarea id="noidung" name="noidung" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Gửi thông tin</button>
+                </form>
+            </div>
+
+            <div id="thank-you-screen">
+                <h2 style="color: #2e7d32; margin-bottom: 10px;">🎉 Cảm ơn bạn!</h2>
+                <p>Góp ý của bạn đã được ghi nhận.</p>
+                <button id="btn-reset" class="submit-btn" style="margin-top: 20px; width: auto;">Gửi thêm góp ý</button>
+            </div>
+        </main>
+        <footer class="footer"><div>Người thực hiện: Nhật Sơn - Doãn Nguyên</div></footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

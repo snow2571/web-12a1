@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thành viên - 12A1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header-banner"><h1 class="header-title">Tập thể lớp 12A1</h1></header>
+        <nav class="navbar">
+            <ul>
+				<li><a href="index.html">Trang chủ</a></li>
+                <li><a href="thanhvien.html" class="active">Các thành viên lớp</a></li>
+                <li><a href="giaovien.html">Các giáo viên giảng dạy</a></li>
+                <li><a href="thanhtich.html">Những thành tích đã cùng nhau đạt được</a></li>
+                <li><a href="kyniem.html">Những kỷ niệm đáng quý cùng nhau</a></li>
+                <li><a href="gopy.html">Góp ý</a></li>
+            </ul>
+        </nav>
+
+        <main class="main-content">
+            <h2 class="page-title">Gương mặt 12A1</h2>
+            <div class="grid-cards">
+            	<!-- 
+
+            		Nội dung của các thành viên 
+
+            	-->
+                <div class="card" data-title="Nguyễn Văn A" data-label1="Ngày sinh" data-info1="01/01/2008" data-label2="Mô tả" data-info2="Lớp trưởng gương mẫu, học giỏi Toán.">
+                    <img src="tv1.png" alt="Nguyễn Văn A">
+                    <h3>Nguyễn Văn A</h3>
+                </div>
+                <div class="card" data-title="Trần Thị B" data-label1="Ngày sinh" data-info1="15/05/2008" data-label2="Mô tả" data-info2="Bí thư chi đoàn nhiệt huyết.">
+                    <img src="anh_b.png" alt="Trần Thị B">
+                    <h3>Trần Thị B</h3>
+                </div>
+            </div>
+        </main>
+        <footer class="footer"><div><strong>Người thực hiện: Nhật Sơn - Doãn Nguyên</strong></div></footer>
+    </div>
+
+    <div id="infoModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-image">
+                <img id="modal-img-tag" src="" alt="Ảnh chi tiết">
+            </div>
+            <div class="modal-info">
+                <h2 id="modal-title">Tiêu đề</h2>
+                <p id="modal-line1"></p>
+                <p id="modal-line2"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

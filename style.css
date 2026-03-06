@@ -1,0 +1,75 @@
+/* Reset CSS và thiết lập cơ bản */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+body { background-color: #f4f4f4; display: flex; justify-content: center; }
+
+/* Bố cục trang */
+.container { width: 100%; max-width: 1200px; background-color: white; box-shadow: 0 0 10px rgba(0,0,0,0.1); min-height: 100vh; display: flex; flex-direction: column; }
+.header-banner { background-image: url('back.png'); background-size: cover; background-position: center; height: 300px; position: relative; background-color: #1a1a1a; display: flex; align-items: center; }
+.header-banner::before { content: ""; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: linear-gradient(to right, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.2) 100%); }
+.header-title { position: relative; color: white; font-size: 36px; font-family: "Times New Roman", Times, serif; padding-left: 30px; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); max-width: 600px; line-height: 1.2; }
+
+/* Thanh điều hướng */
+.navbar { background-color: #8B1A1A; }
+.navbar ul { list-style-type: none; display: flex; flex-wrap: wrap; }
+.navbar li { border-right: 1px solid #a33838; }
+.navbar li:last-child { border-right: none; }
+.navbar a { display: block; color: white; text-decoration: none; padding: 10px 15px; font-size: 14px; font-weight: bold; }
+.navbar a:hover, .navbar a.active { background-color: #a32424; }
+
+/* Nội dung chính */
+.main-content { background-color: #B26A4A; flex: 1; padding: 30px; color: white; }
+.page-title { text-align: center; margin-bottom: 30px; font-size: 28px; text-transform: uppercase; border-bottom: 2px solid white; padding-bottom: 10px; }
+
+/* Trang chủ - Flexbox cho giới thiệu */
+.home-intro { display: flex; gap: 20px; }
+.home-intro img { width: 100%; max-width: 400px; border: 2px solid #fff; box-shadow: 2px 2px 5px rgba(0,0,0,0.3); }
+.home-intro p { font-size: 16px; line-height: 1.6; text-align: justify; }
+
+/* Cấu trúc dạng lưới cho Thẻ */
+.grid-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 20px; }
+.card { background-color: white; color: #333; text-align: center; border-radius: 8px; overflow: hidden; cursor: pointer; transition: 0.3s; box-shadow: 0 4px 8px rgba(0,0,0,0.2); }
+.card img { width: 100%; height: 250px; object-fit: cover; }
+.card h3 { padding: 10px; font-size: 18px; color: #8B1A1A; }
+.card:hover { opacity: 0.8; transform: scale(1.02); }
+
+/* Cấu trúc Ô vuông cho Sự kiện */
+.grid-events { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 30px; }
+.card-event { text-align: center; cursor: pointer; transition: 0.3s; }
+.card-event .square-box { background-color: #fff; width: 100%; aspect-ratio: 1 / 1; display: flex; justify-content: center; align-items: center; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.3); overflow: hidden; margin-bottom: 15px; }
+.card-event .square-box img { width: 100%; height: 100%; object-fit: cover; }
+.card-event h3 { font-size: 20px; color: white; text-shadow: 1px 1px 3px rgba(0,0,0,0.5); }
+.card-event:hover { opacity: 0.8; transform: scale(1.02); }
+
+/* --- KHUNG MODAL (BỐ CỤC 2 CỘT: ẢNH + TEXT) --- */
+.modal { display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.7); align-items: center; justify-content: center; }
+.modal-content { background-color: #fefefe; color: #333; padding: 0; border-radius: 10px; width: 80%; max-width: 800px; display: flex; flex-direction: row; overflow: hidden; position: relative; box-shadow: 0 5px 15px rgba(0,0,0,0.5); animation: fadein 0.3s; }
+@keyframes fadein { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: translateY(0); } }
+
+.modal-image { flex: 1; background-color: #e0e0e0; display: flex; }
+.modal-image img { width: 100%; height: 100%; max-height: 400px; object-fit: cover; }
+
+.modal-info { flex: 1; padding: 30px; display: flex; flex-direction: column; justify-content: center; }
+.modal-info h2 { color: #8B1A1A; margin-bottom: 15px; border-bottom: 2px solid #ccc; padding-bottom: 5px; font-size: 24px; }
+.modal-info p { margin-bottom: 15px; line-height: 1.6; font-size: 16px; }
+
+.close-btn { color: #555; background: white; border-radius: 50%; width: 35px; height: 35px; display: flex; align-items: center; justify-content: center; position: absolute; top: 10px; right: 10px; font-size: 24px; font-weight: bold; cursor: pointer; box-shadow: 0 2px 5px rgba(0,0,0,0.3); z-index: 10; transition: 0.2s; }
+.close-btn:hover { color: white; background: red; }
+
+/* Tự động gập thành 1 cột trên màn hình điện thoại nhỏ */
+@media (max-width: 600px) {
+    .modal-content { flex-direction: column; }
+    .modal-image img { max-height: 250px; }
+    .home-intro { flex-direction: column; }
+}
+
+/* Góp ý Form */
+.form-container { background-color: white; color: #333; padding: 30px; border-radius: 10px; max-width: 700px; margin: 0 auto; box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
+.form-group { margin-bottom: 15px; }
+.form-group label { display: block; font-weight: bold; margin-bottom: 5px; }
+.form-group input, .form-group textarea, .form-group select { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; font-size: 16px; }
+.submit-btn { background-color: #8B1A1A; color: white; padding: 12px 20px; border: none; border-radius: 5px; cursor: pointer; font-size: 16px; width: 100%; font-weight: bold;}
+.submit-btn:hover { background-color: #a32424; }
+#thank-you-screen { display: none; text-align: center; background-color: white; color: #333; padding: 50px; border-radius: 10px; max-width: 700px; margin: 0 auto; }
+
+/* Chân trang */
+.footer { background-color: #8B1A1A; color: white; padding: 15px 30px; font-size: 12px; line-height: 1.8; margin-top: auto; }
